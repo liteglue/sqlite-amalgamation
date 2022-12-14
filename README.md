@@ -1,6 +1,6 @@
 # SQLite amalgamation
 
-SQLite version: 3.38.5
+SQLite version: 3.40.0
 
 ## License
 
